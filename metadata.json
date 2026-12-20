@@ -1,0 +1,6 @@
+{
+  "name": "College ERP — SXIET",
+  "description": "St. Xavier's Institute of Engineering & Technology ERP portal with role-based dashboards for Super Admin, HOD, and Faculty, plus interactive attendance management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
